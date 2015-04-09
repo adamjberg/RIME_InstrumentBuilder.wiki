@@ -1,6 +1,6 @@
 ###Instrument Builder Connection Setup
 
-![Connection Setup](https://github.com/adamjberg/RIME_InstrumentBuilder/blob/master/images/ConnectionSetup.png)
+[[images/ConnectionSetup.png]]
 
 ##Connecting to the RIME Mobile Application
 
