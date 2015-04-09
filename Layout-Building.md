@@ -34,4 +34,4 @@ By default, all controls will send float values ranging from 0 to 1.  For exampl
 ##Deleting a Control
 In order to delete a control, click on the desired control to remove.  The "Control" tab will appear, and the "Delete" button will remove the button from the layout.
 
-Now that you have a layout head to the [Connection Setup](Connection-Setup.md) page to learn how to connect to the mobile application.
+Now that you have a layout head to the [Connection Setup](Connection-Setup) page to learn how to connect to the mobile application.
