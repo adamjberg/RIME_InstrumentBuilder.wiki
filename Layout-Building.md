@@ -1,6 +1,6 @@
 #Instrument Builder - Layout Building
 
-![](https://github.com/adamjberg/RIME_InstrumentBuilder/blob/master/images/LayoutBuilder.png)
+[[/images/LayoutBuilder.png]]
 
 ##Layout Setup
 The sidebar can be used to adjust the sizing of the layout.  This helps accommodate different resolution screens. The name will be used to identify this layout when saving and loading.  
@@ -15,7 +15,7 @@ Pressing Load will bring up a popup with all previously saved layouts.  Once one
 Controls can be added by clicking a location in the middle white square (This represents the phone).  A popup will appear listing the available controls.  Once one is selected it is placed with the top-left corner where the mouse was originally clicked.
 
 ##Control Sidebar
-![Control Sidebar](https://github.com/adamjberg/RIME_InstrumentBuilder/blob/master/images/ControlSidebar.png)
+[[images/ControlSidebar.png]]
 
 ##Moving a control
 ###Click and Drag
@@ -34,4 +34,4 @@ By default, all controls will send float values ranging from 0 to 1.  For exampl
 ##Deleting a Control
 In order to delete a control, click on the desired control to remove.  The "Control" tab will appear, and the "Delete" button will remove the button from the layout.
 
-Now that you have a layout head to the [Connection Setup](https://github.com/adamjberg/RIME_InstrumentBuilder/wiki/Connection-Setup) page to learn how to connect to the mobile application.
+Now that you have a layout head to the [Connection Setup](Connection-Setup.md) page to learn how to connect to the mobile application.
